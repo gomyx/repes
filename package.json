@@ -1,0 +1,5 @@
+{
+  "name": "repes",
+  "version": "0.1.0",
+  "description": "repes - round trip for measured quantities, in TypeScript"
+}
